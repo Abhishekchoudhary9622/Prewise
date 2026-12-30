@@ -14,7 +14,6 @@ from leados.api.deps import AppContainer
 from leados.api.errors import register_exception_handlers
 from leados.api.v1 import crm, ingestion, ops
 from leados.config import Settings, get_settings
-from leados.db.postgres_store import PostgresLeadOSStore
 from leados.db.store import InMemoryLeadOSStore, LeadOSStore
 from leados.followup.channels import ChannelAdapter, MockChannelAdapter
 from leados.followup.worker import OutboxWorker
@@ -38,6 +37,8 @@ def build_container(
     if store_override is not None:
         store = store_override
     elif settings.effective_storage_backend == "postgres":
+        from leados.db.postgres_store import PostgresLeadOSStore
+
         store = PostgresLeadOSStore(settings.database_url)
     else:
         store = InMemoryLeadOSStore()
