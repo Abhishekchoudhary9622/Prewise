@@ -1,0 +1,7 @@
+name: rubric_v2_budget_gate
+prompt_version: qualification_v2
+rubric_version: rubric_v2
+provider: groq
+model: llama-3.3-70b-versatile
+offline_model_alias: fake-deterministic-v2
+description: Experiment run using qualification_v2 + rubric_v2 (adds hot_allowed_budget_bands=[enterprise, mid_market])

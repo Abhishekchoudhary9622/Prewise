@@ -1,0 +1,7 @@
+name: rubric_v1_control
+prompt_version: qualification_v2
+rubric_version: rubric_v1
+provider: groq
+model: llama-3.3-70b-versatile
+offline_model_alias: fake-deterministic-v2
+description: Control run using qualification_v2 + original rubric_v1 (no budget feasibility gate on Hot tier)

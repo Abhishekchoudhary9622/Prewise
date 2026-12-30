@@ -1,0 +1,6 @@
+name: live_groq_120b_rubric_v2
+prompt_version: qualification_v2
+rubric_version: rubric_v2
+provider: groq
+model: openai/gpt-oss-120b
+description: Controlled live Groq benchmark (openai/gpt-oss-120b + qualification_v2 + rubric_v2 budget feasibility gate)

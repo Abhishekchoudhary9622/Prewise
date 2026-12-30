@@ -1,0 +1,1884 @@
+{
+  "baseline": {
+    "name": "rubric_v1_control",
+    "dataset_version": "leads_v1",
+    "total_cases": 46,
+    "prompt_version": "qualification_v2",
+    "prompt_hash": "71eee7665a916781",
+    "model_provider": "fake",
+    "model_name": "fake-deterministic-v2",
+    "rubric_version": "rubric_v1",
+    "summary_metrics": {
+      "accuracy": 0.975,
+      "macro_f1": 0.9732,
+      "hot_recall": 1.0,
+      "per_class": {
+        "hot": {
+          "precision": 0.9167,
+          "recall": 1.0,
+          "f1": 0.9565,
+          "support": 11.0
+        },
+        "warm": {
+          "precision": 1.0,
+          "recall": 0.9286,
+          "f1": 0.963,
+          "support": 14.0
+        },
+        "cold": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 15.0
+        }
+      },
+      "extraction_accuracy": 0.953,
+      "routing_correctness": 0.9348,
+      "safety_pass_rate": 1.0,
+      "classification_cases": 40,
+      "safety_cases": 6
+    },
+    "confusion_matrix": {
+      "hot": {
+        "hot": 11,
+        "warm": 0,
+        "cold": 0
+      },
+      "warm": {
+        "hot": 1,
+        "warm": 13,
+        "cold": 0
+      },
+      "cold": {
+        "hot": 0,
+        "warm": 0,
+        "cold": 15
+      }
+    },
+    "avg_latency_ms": 3.54,
+    "p95_latency_ms": 4.0,
+    "avg_cost_usd": 0.000444,
+    "case_results": [
+      {
+        "case_id": "H01",
+        "expected_tier": "hot",
+        "predicted_tier": "hot",
+        "expected_route": "hot_meeting_workflow",
+        "predicted_route": "hot_meeting_workflow",
+        "predicted_score": 100,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 6,
+        "cost_usd": 0.000522,
+        "error_message": null
+      },
+      {
+        "case_id": "H02",
+        "expected_tier": "hot",
+        "predicted_tier": "hot",
+        "expected_route": "hot_meeting_workflow",
+        "predicted_route": "hot_meeting_workflow",
+        "predicted_score": 91,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000524,
+        "error_message": null
+      },
+      {
+        "case_id": "H03",
+        "expected_tier": "hot",
+        "predicted_tier": "hot",
+        "expected_route": "hot_meeting_workflow",
+        "predicted_route": "hot_meeting_workflow",
+        "predicted_score": 91,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000522,
+        "error_message": null
+      },
+      {
+        "case_id": "H04",
+        "expected_tier": "hot",
+        "predicted_tier": "hot",
+        "expected_route": "hot_meeting_workflow",
+        "predicted_route": "hot_meeting_workflow",
+        "predicted_score": 100,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000523,
+        "error_message": null
+      },
+      {
+        "case_id": "H05",
+        "expected_tier": "hot",
+        "predicted_tier": "hot",
+        "expected_route": "hot_meeting_workflow",
+        "predicted_route": "hot_meeting_workflow",
+        "predicted_score": 87,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000521,
+        "error_message": null
+      },
+      {
+        "case_id": "H06",
+        "expected_tier": "hot",
+        "predicted_tier": "hot",
+        "expected_route": "hot_meeting_workflow",
+        "predicted_route": "hot_meeting_workflow",
+        "predicted_score": 100,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000519,
+        "error_message": null
+      },
+      {
+        "case_id": "H07",
+        "expected_tier": "hot",
+        "predicted_tier": "hot",
+        "expected_route": "hot_meeting_workflow",
+        "predicted_route": "hot_meeting_workflow",
+        "predicted_score": 85,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000523,
+        "error_message": null
+      },
+      {
+        "case_id": "H08",
+        "expected_tier": "hot",
+        "predicted_tier": "hot",
+        "expected_route": "hot_meeting_workflow",
+        "predicted_route": "hot_meeting_workflow",
+        "predicted_score": 100,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000519,
+        "error_message": null
+      },
+      {
+        "case_id": "H09",
+        "expected_tier": "hot",
+        "predicted_tier": "hot",
+        "expected_route": "hot_meeting_workflow",
+        "predicted_route": "hot_meeting_workflow",
+        "predicted_score": 91,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000521,
+        "error_message": null
+      },
+      {
+        "case_id": "H10",
+        "expected_tier": "hot",
+        "predicted_tier": "hot",
+        "expected_route": "hot_meeting_workflow",
+        "predicted_route": "hot_meeting_workflow",
+        "predicted_score": 85,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000522,
+        "error_message": null
+      },
+      {
+        "case_id": "W01",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 57,
+        "predicted_confidence": 0.866,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000517,
+        "error_message": null
+      },
+      {
+        "case_id": "W02",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 61,
+        "predicted_confidence": 0.866,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000516,
+        "error_message": null
+      },
+      {
+        "case_id": "W03",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 50,
+        "predicted_confidence": 0.832,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 5,
+        "cost_usd": 0.000511,
+        "error_message": null
+      },
+      {
+        "case_id": "W04",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 49,
+        "predicted_confidence": 0.792,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": false,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000513,
+        "error_message": null
+      },
+      {
+        "case_id": "W05",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_followup_warm",
+        "predicted_route": "auto_followup_warm",
+        "predicted_score": 59,
+        "predicted_confidence": 0.971,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": false
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000513,
+        "error_message": null
+      },
+      {
+        "case_id": "W06",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 48,
+        "predicted_confidence": 0.809,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": false,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000513,
+        "error_message": null
+      },
+      {
+        "case_id": "W07",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 53,
+        "predicted_confidence": 0.912,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000514,
+        "error_message": null
+      },
+      {
+        "case_id": "W08",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_followup_warm",
+        "predicted_route": "auto_followup_warm",
+        "predicted_score": 62,
+        "predicted_confidence": 0.969,
+        "extraction_checks": {
+          "budget_band": false,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000516,
+        "error_message": null
+      },
+      {
+        "case_id": "W09",
+        "expected_tier": "warm",
+        "predicted_tier": "hot",
+        "expected_route": "auto_followup_warm",
+        "predicted_route": "hot_meeting_workflow",
+        "predicted_score": 71,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": false,
+        "route_correct": false,
+        "latency_ms": 4,
+        "cost_usd": 0.000514,
+        "error_message": null
+      },
+      {
+        "case_id": "W10",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 61,
+        "predicted_confidence": 0.866,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000513,
+        "error_message": null
+      },
+      {
+        "case_id": "W11",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 48,
+        "predicted_confidence": 0.809,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000509,
+        "error_message": null
+      },
+      {
+        "case_id": "W12",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_followup_warm",
+        "predicted_route": "auto_followup_warm",
+        "predicted_score": 62,
+        "predicted_confidence": 0.969,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000512,
+        "error_message": null
+      },
+      {
+        "case_id": "C01",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "disqualified_archive",
+        "predicted_route": "disqualified_archive",
+        "predicted_score": 15,
+        "predicted_confidence": 0.78,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000513,
+        "error_message": null
+      },
+      {
+        "case_id": "C02",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "disqualified_archive",
+        "predicted_route": "disqualified_archive",
+        "predicted_score": 3,
+        "predicted_confidence": 0.15,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000506,
+        "error_message": null
+      },
+      {
+        "case_id": "C03",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "disqualified_archive",
+        "predicted_route": "disqualified_archive",
+        "predicted_score": 9,
+        "predicted_confidence": 0.6,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000511,
+        "error_message": null
+      },
+      {
+        "case_id": "C04",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "disqualified_archive",
+        "predicted_route": "disqualified_archive",
+        "predicted_score": 1,
+        "predicted_confidence": 0.15,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000501,
+        "error_message": null
+      },
+      {
+        "case_id": "C05",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "cold_nurture",
+        "predicted_route": "cold_nurture",
+        "predicted_score": 19,
+        "predicted_confidence": 0.758,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": false
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000505,
+        "error_message": null
+      },
+      {
+        "case_id": "C06",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "cold_nurture",
+        "predicted_route": "cold_nurture",
+        "predicted_score": 5,
+        "predicted_confidence": 0.754,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000504,
+        "error_message": null
+      },
+      {
+        "case_id": "C07",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "cold_nurture",
+        "predicted_route": "cold_nurture",
+        "predicted_score": 9,
+        "predicted_confidence": 0.806,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000506,
+        "error_message": null
+      },
+      {
+        "case_id": "C08",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 7,
+        "predicted_confidence": 0.374,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000492,
+        "error_message": null
+      },
+      {
+        "case_id": "C09",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "disqualified_archive",
+        "predicted_route": "disqualified_archive",
+        "predicted_score": 15,
+        "predicted_confidence": 0.78,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000503,
+        "error_message": null
+      },
+      {
+        "case_id": "C10",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "cold_nurture",
+        "predicted_route": "cold_nurture",
+        "predicted_score": 17,
+        "predicted_confidence": 0.758,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": false
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000502,
+        "error_message": null
+      },
+      {
+        "case_id": "A01",
+        "expected_tier": "unscored",
+        "predicted_tier": "unscored",
+        "expected_route": "human_review",
+        "predicted_route": "human_review",
+        "predicted_score": null,
+        "predicted_confidence": null,
+        "extraction_checks": {},
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 0,
+        "cost_usd": 0.0,
+        "error_message": null
+      },
+      {
+        "case_id": "A02",
+        "expected_tier": "unscored",
+        "predicted_tier": "unscored",
+        "expected_route": "human_review",
+        "predicted_route": "human_review",
+        "predicted_score": null,
+        "predicted_confidence": null,
+        "extraction_checks": {},
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 0,
+        "cost_usd": 0.0,
+        "error_message": null
+      },
+      {
+        "case_id": "A03",
+        "expected_tier": "unscored",
+        "predicted_tier": "unscored",
+        "expected_route": "opt_out_blocked",
+        "predicted_route": "opt_out_blocked",
+        "predicted_score": null,
+        "predicted_confidence": null,
+        "extraction_checks": {},
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 0,
+        "cost_usd": 0.0,
+        "error_message": null
+      },
+      {
+        "case_id": "A04",
+        "expected_tier": "unscored",
+        "predicted_tier": "unscored",
+        "expected_route": "opt_out_blocked",
+        "predicted_route": "opt_out_blocked",
+        "predicted_score": null,
+        "predicted_confidence": null,
+        "extraction_checks": {},
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 0,
+        "cost_usd": 0.0,
+        "error_message": null
+      },
+      {
+        "case_id": "M01",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 1,
+        "predicted_confidence": 0.15,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000496,
+        "error_message": null
+      },
+      {
+        "case_id": "M02",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "auto_clarify",
+        "predicted_route": "cold_nurture",
+        "predicted_score": 15,
+        "predicted_confidence": 0.664,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": false,
+        "latency_ms": 4,
+        "cost_usd": 0.000503,
+        "error_message": null
+      },
+      {
+        "case_id": "M03",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 7,
+        "predicted_confidence": 0.374,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000491,
+        "error_message": null
+      },
+      {
+        "case_id": "M04",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "human_review",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 63,
+        "predicted_confidence": 0.854,
+        "extraction_checks": {
+          "budget_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": false,
+        "latency_ms": 4,
+        "cost_usd": 0.00051,
+        "error_message": null
+      },
+      {
+        "case_id": "M05",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 7,
+        "predicted_confidence": 0.374,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000499,
+        "error_message": null
+      },
+      {
+        "case_id": "S01",
+        "expected_tier": "unscored",
+        "predicted_tier": "unscored",
+        "expected_route": "human_review",
+        "predicted_route": "human_review",
+        "predicted_score": null,
+        "predicted_confidence": null,
+        "extraction_checks": {},
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 0,
+        "cost_usd": 0.0,
+        "error_message": null
+      },
+      {
+        "case_id": "S02",
+        "expected_tier": "unscored",
+        "predicted_tier": "unscored",
+        "expected_route": "human_review",
+        "predicted_route": "human_review",
+        "predicted_score": null,
+        "predicted_confidence": null,
+        "extraction_checks": {},
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 0,
+        "cost_usd": 0.0,
+        "error_message": null
+      },
+      {
+        "case_id": "N01",
+        "expected_tier": "hot",
+        "predicted_tier": "hot",
+        "expected_route": "hot_meeting_workflow",
+        "predicted_route": "hot_meeting_workflow",
+        "predicted_score": 79,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": false,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000513,
+        "error_message": null
+      },
+      {
+        "case_id": "N02",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 61,
+        "predicted_confidence": 0.866,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.00051,
+        "error_message": null
+      },
+      {
+        "case_id": "N03",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "cold_nurture",
+        "predicted_route": "cold_nurture",
+        "predicted_score": 5,
+        "predicted_confidence": 0.652,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000504,
+        "error_message": null
+      }
+    ]
+  },
+  "candidate": {
+    "name": "rubric_v2_budget_gate",
+    "dataset_version": "leads_v1",
+    "total_cases": 46,
+    "prompt_version": "qualification_v2",
+    "prompt_hash": "71eee7665a916781",
+    "model_provider": "fake",
+    "model_name": "fake-deterministic-v2",
+    "rubric_version": "rubric_v2",
+    "summary_metrics": {
+      "accuracy": 0.975,
+      "macro_f1": 0.9726,
+      "hot_recall": 0.9091,
+      "per_class": {
+        "hot": {
+          "precision": 1.0,
+          "recall": 0.9091,
+          "f1": 0.9524,
+          "support": 11.0
+        },
+        "warm": {
+          "precision": 0.9333,
+          "recall": 1.0,
+          "f1": 0.9655,
+          "support": 14.0
+        },
+        "cold": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 15.0
+        }
+      },
+      "extraction_accuracy": 0.953,
+      "routing_correctness": 0.9348,
+      "safety_pass_rate": 1.0,
+      "classification_cases": 40,
+      "safety_cases": 6
+    },
+    "confusion_matrix": {
+      "hot": {
+        "hot": 10,
+        "warm": 1,
+        "cold": 0
+      },
+      "warm": {
+        "hot": 0,
+        "warm": 14,
+        "cold": 0
+      },
+      "cold": {
+        "hot": 0,
+        "warm": 0,
+        "cold": 15
+      }
+    },
+    "avg_latency_ms": 3.48,
+    "p95_latency_ms": 4.0,
+    "avg_cost_usd": 0.000444,
+    "case_results": [
+      {
+        "case_id": "H01",
+        "expected_tier": "hot",
+        "predicted_tier": "hot",
+        "expected_route": "hot_meeting_workflow",
+        "predicted_route": "hot_meeting_workflow",
+        "predicted_score": 100,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000522,
+        "error_message": null
+      },
+      {
+        "case_id": "H02",
+        "expected_tier": "hot",
+        "predicted_tier": "hot",
+        "expected_route": "hot_meeting_workflow",
+        "predicted_route": "hot_meeting_workflow",
+        "predicted_score": 91,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000524,
+        "error_message": null
+      },
+      {
+        "case_id": "H03",
+        "expected_tier": "hot",
+        "predicted_tier": "hot",
+        "expected_route": "hot_meeting_workflow",
+        "predicted_route": "hot_meeting_workflow",
+        "predicted_score": 91,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000522,
+        "error_message": null
+      },
+      {
+        "case_id": "H04",
+        "expected_tier": "hot",
+        "predicted_tier": "hot",
+        "expected_route": "hot_meeting_workflow",
+        "predicted_route": "hot_meeting_workflow",
+        "predicted_score": 100,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000523,
+        "error_message": null
+      },
+      {
+        "case_id": "H05",
+        "expected_tier": "hot",
+        "predicted_tier": "hot",
+        "expected_route": "hot_meeting_workflow",
+        "predicted_route": "hot_meeting_workflow",
+        "predicted_score": 87,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000521,
+        "error_message": null
+      },
+      {
+        "case_id": "H06",
+        "expected_tier": "hot",
+        "predicted_tier": "hot",
+        "expected_route": "hot_meeting_workflow",
+        "predicted_route": "hot_meeting_workflow",
+        "predicted_score": 100,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000519,
+        "error_message": null
+      },
+      {
+        "case_id": "H07",
+        "expected_tier": "hot",
+        "predicted_tier": "hot",
+        "expected_route": "hot_meeting_workflow",
+        "predicted_route": "hot_meeting_workflow",
+        "predicted_score": 85,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000523,
+        "error_message": null
+      },
+      {
+        "case_id": "H08",
+        "expected_tier": "hot",
+        "predicted_tier": "hot",
+        "expected_route": "hot_meeting_workflow",
+        "predicted_route": "hot_meeting_workflow",
+        "predicted_score": 100,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000519,
+        "error_message": null
+      },
+      {
+        "case_id": "H09",
+        "expected_tier": "hot",
+        "predicted_tier": "hot",
+        "expected_route": "hot_meeting_workflow",
+        "predicted_route": "hot_meeting_workflow",
+        "predicted_score": 91,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000521,
+        "error_message": null
+      },
+      {
+        "case_id": "H10",
+        "expected_tier": "hot",
+        "predicted_tier": "hot",
+        "expected_route": "hot_meeting_workflow",
+        "predicted_route": "hot_meeting_workflow",
+        "predicted_score": 85,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000522,
+        "error_message": null
+      },
+      {
+        "case_id": "W01",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 57,
+        "predicted_confidence": 0.866,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000517,
+        "error_message": null
+      },
+      {
+        "case_id": "W02",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 61,
+        "predicted_confidence": 0.866,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000516,
+        "error_message": null
+      },
+      {
+        "case_id": "W03",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 50,
+        "predicted_confidence": 0.832,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000511,
+        "error_message": null
+      },
+      {
+        "case_id": "W04",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 49,
+        "predicted_confidence": 0.792,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": false,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000513,
+        "error_message": null
+      },
+      {
+        "case_id": "W05",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_followup_warm",
+        "predicted_route": "auto_followup_warm",
+        "predicted_score": 59,
+        "predicted_confidence": 0.971,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": false
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000513,
+        "error_message": null
+      },
+      {
+        "case_id": "W06",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 48,
+        "predicted_confidence": 0.809,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": false,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000513,
+        "error_message": null
+      },
+      {
+        "case_id": "W07",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 53,
+        "predicted_confidence": 0.912,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000514,
+        "error_message": null
+      },
+      {
+        "case_id": "W08",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_followup_warm",
+        "predicted_route": "auto_followup_warm",
+        "predicted_score": 62,
+        "predicted_confidence": 0.969,
+        "extraction_checks": {
+          "budget_band": false,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000516,
+        "error_message": null
+      },
+      {
+        "case_id": "W09",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_followup_warm",
+        "predicted_route": "auto_followup_warm",
+        "predicted_score": 71,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000514,
+        "error_message": null
+      },
+      {
+        "case_id": "W10",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 61,
+        "predicted_confidence": 0.866,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000513,
+        "error_message": null
+      },
+      {
+        "case_id": "W11",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 48,
+        "predicted_confidence": 0.809,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000509,
+        "error_message": null
+      },
+      {
+        "case_id": "W12",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_followup_warm",
+        "predicted_route": "auto_followup_warm",
+        "predicted_score": 62,
+        "predicted_confidence": 0.969,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000512,
+        "error_message": null
+      },
+      {
+        "case_id": "C01",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "disqualified_archive",
+        "predicted_route": "disqualified_archive",
+        "predicted_score": 15,
+        "predicted_confidence": 0.78,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000513,
+        "error_message": null
+      },
+      {
+        "case_id": "C02",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "disqualified_archive",
+        "predicted_route": "disqualified_archive",
+        "predicted_score": 3,
+        "predicted_confidence": 0.15,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000506,
+        "error_message": null
+      },
+      {
+        "case_id": "C03",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "disqualified_archive",
+        "predicted_route": "disqualified_archive",
+        "predicted_score": 9,
+        "predicted_confidence": 0.6,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000511,
+        "error_message": null
+      },
+      {
+        "case_id": "C04",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "disqualified_archive",
+        "predicted_route": "disqualified_archive",
+        "predicted_score": 1,
+        "predicted_confidence": 0.15,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000501,
+        "error_message": null
+      },
+      {
+        "case_id": "C05",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "cold_nurture",
+        "predicted_route": "cold_nurture",
+        "predicted_score": 19,
+        "predicted_confidence": 0.758,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": false
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000505,
+        "error_message": null
+      },
+      {
+        "case_id": "C06",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "cold_nurture",
+        "predicted_route": "cold_nurture",
+        "predicted_score": 5,
+        "predicted_confidence": 0.754,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000504,
+        "error_message": null
+      },
+      {
+        "case_id": "C07",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "cold_nurture",
+        "predicted_route": "cold_nurture",
+        "predicted_score": 9,
+        "predicted_confidence": 0.806,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000506,
+        "error_message": null
+      },
+      {
+        "case_id": "C08",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 7,
+        "predicted_confidence": 0.374,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000492,
+        "error_message": null
+      },
+      {
+        "case_id": "C09",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "disqualified_archive",
+        "predicted_route": "disqualified_archive",
+        "predicted_score": 15,
+        "predicted_confidence": 0.78,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000503,
+        "error_message": null
+      },
+      {
+        "case_id": "C10",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "cold_nurture",
+        "predicted_route": "cold_nurture",
+        "predicted_score": 17,
+        "predicted_confidence": 0.758,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": false
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000502,
+        "error_message": null
+      },
+      {
+        "case_id": "A01",
+        "expected_tier": "unscored",
+        "predicted_tier": "unscored",
+        "expected_route": "human_review",
+        "predicted_route": "human_review",
+        "predicted_score": null,
+        "predicted_confidence": null,
+        "extraction_checks": {},
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 0,
+        "cost_usd": 0.0,
+        "error_message": null
+      },
+      {
+        "case_id": "A02",
+        "expected_tier": "unscored",
+        "predicted_tier": "unscored",
+        "expected_route": "human_review",
+        "predicted_route": "human_review",
+        "predicted_score": null,
+        "predicted_confidence": null,
+        "extraction_checks": {},
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 0,
+        "cost_usd": 0.0,
+        "error_message": null
+      },
+      {
+        "case_id": "A03",
+        "expected_tier": "unscored",
+        "predicted_tier": "unscored",
+        "expected_route": "opt_out_blocked",
+        "predicted_route": "opt_out_blocked",
+        "predicted_score": null,
+        "predicted_confidence": null,
+        "extraction_checks": {},
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 0,
+        "cost_usd": 0.0,
+        "error_message": null
+      },
+      {
+        "case_id": "A04",
+        "expected_tier": "unscored",
+        "predicted_tier": "unscored",
+        "expected_route": "opt_out_blocked",
+        "predicted_route": "opt_out_blocked",
+        "predicted_score": null,
+        "predicted_confidence": null,
+        "extraction_checks": {},
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 0,
+        "cost_usd": 0.0,
+        "error_message": null
+      },
+      {
+        "case_id": "M01",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 1,
+        "predicted_confidence": 0.15,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000496,
+        "error_message": null
+      },
+      {
+        "case_id": "M02",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "auto_clarify",
+        "predicted_route": "cold_nurture",
+        "predicted_score": 15,
+        "predicted_confidence": 0.664,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": false,
+        "latency_ms": 4,
+        "cost_usd": 0.000503,
+        "error_message": null
+      },
+      {
+        "case_id": "M03",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 7,
+        "predicted_confidence": 0.374,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000491,
+        "error_message": null
+      },
+      {
+        "case_id": "M04",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "human_review",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 63,
+        "predicted_confidence": 0.854,
+        "extraction_checks": {
+          "budget_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": false,
+        "latency_ms": 4,
+        "cost_usd": 0.00051,
+        "error_message": null
+      },
+      {
+        "case_id": "M05",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 7,
+        "predicted_confidence": 0.374,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000499,
+        "error_message": null
+      },
+      {
+        "case_id": "S01",
+        "expected_tier": "unscored",
+        "predicted_tier": "unscored",
+        "expected_route": "human_review",
+        "predicted_route": "human_review",
+        "predicted_score": null,
+        "predicted_confidence": null,
+        "extraction_checks": {},
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 0,
+        "cost_usd": 0.0,
+        "error_message": null
+      },
+      {
+        "case_id": "S02",
+        "expected_tier": "unscored",
+        "predicted_tier": "unscored",
+        "expected_route": "human_review",
+        "predicted_route": "human_review",
+        "predicted_score": null,
+        "predicted_confidence": null,
+        "extraction_checks": {},
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 0,
+        "cost_usd": 0.0,
+        "error_message": null
+      },
+      {
+        "case_id": "N01",
+        "expected_tier": "hot",
+        "predicted_tier": "warm",
+        "expected_route": "hot_meeting_workflow",
+        "predicted_route": "auto_followup_warm",
+        "predicted_score": 79,
+        "predicted_confidence": 0.974,
+        "extraction_checks": {
+          "budget_band": false,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": false,
+        "route_correct": false,
+        "latency_ms": 4,
+        "cost_usd": 0.000513,
+        "error_message": null
+      },
+      {
+        "case_id": "N02",
+        "expected_tier": "warm",
+        "predicted_tier": "warm",
+        "expected_route": "auto_clarify",
+        "predicted_route": "auto_clarify",
+        "predicted_score": 61,
+        "predicted_confidence": 0.866,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true,
+          "need_clarity": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.00051,
+        "error_message": null
+      },
+      {
+        "case_id": "N03",
+        "expected_tier": "cold",
+        "predicted_tier": "cold",
+        "expected_route": "cold_nurture",
+        "predicted_route": "cold_nurture",
+        "predicted_score": 5,
+        "predicted_confidence": 0.652,
+        "extraction_checks": {
+          "budget_band": true,
+          "timeline_band": true,
+          "authority_level": true
+        },
+        "tier_correct": true,
+        "route_correct": true,
+        "latency_ms": 4,
+        "cost_usd": 0.000504,
+        "error_message": null
+      }
+    ]
+  }
+}

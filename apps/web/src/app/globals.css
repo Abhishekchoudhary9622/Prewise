@@ -1,0 +1,297 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --bg-canvas: #f1f0ec;
+  --bg-surface: #e8e6e0;
+  --bg-card: #ffffff;
+  --bg-panel: #171917;
+  --bg-panel-elevated: #202320;
+  --border-panel: #2b2f2b;
+  --ink-panel: #f1f0ec;
+  --ink-panel-muted: #9a9e97;
+  --border-hairline: #dddad2;
+  --border-strong: #c6c2b8;
+  --ink-primary: #171917;
+  --ink-muted: #52554f;
+  --ink-subtle: #787b74;
+  --accent-lime: #b6f23a;
+  --accent-lime-hover: #a5e02c;
+  --accent-lime-ink: #171917;
+  --motion-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --spot-x: 50%;
+  --spot-y: 50%;
+  --spot-opacity: 0;
+}
+
+.dark {
+  color-scheme: dark;
+  --bg-canvas: #111311;
+  --bg-surface: #1b1e1b;
+  --bg-card: #171917;
+  --bg-panel: #0c0e0c;
+  --bg-panel-elevated: #171917;
+  --border-panel: #282c28;
+  --ink-panel: #f1f0ec;
+  --ink-panel-muted: #92968f;
+  --border-hairline: #282c28;
+  --border-strong: #3a3f3a;
+  --ink-primary: #f1f0ec;
+  --ink-muted: #a4a8a0;
+  --ink-subtle: #737870;
+  --accent-lime: #b6f23a;
+  --accent-lime-hover: #c5f75c;
+  --accent-lime-ink: #171917;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  border-color: var(--border-hairline);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-lime);
+  outline-offset: 2px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tactile press feedback for enabled buttons */
+button:not(:disabled) {
+  transition: transform 110ms var(--motion-ease), background-color 150ms ease, border-color 150ms ease, color 150ms ease, opacity 150ms ease;
+}
+button:active:not(:disabled) {
+  transform: scale(0.985);
+}
+
+/* Subtle paper grain texture (ultra-low opacity, non-blocking) */
+.grain-overlay {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  opacity: 0.028;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Fine technical grid inside dark analytics panels + imperceptible drift */
+.panel-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(241, 240, 236, 0.038) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(241, 240, 236, 0.038) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+@keyframes grid-drift {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 28px 28px;
+  }
+}
+
+.panel-grid-animated {
+  animation: grid-drift 32s linear infinite;
+}
+
+/* Cursor-following low-opacity radial lime spotlight (desktop hover only) */
+.spotlight-panel {
+  position: relative;
+}
+.spotlight-panel::before {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: var(--spot-opacity, 0);
+  transition: opacity 280ms ease;
+  background: radial-gradient(
+    420px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+    rgba(182, 242, 58, 0.065),
+    transparent 65%
+  );
+}
+.spotlight-panel > * {
+  position: relative;
+  z-index: 1;
+}
+@media (hover: none), (pointer: coarse) {
+  .spotlight-panel::before {
+    display: none;
+  }
+}
+
+/* Editorial underline reveal & CTA arrow glide */
+.link-underline {
+  position: relative;
+}
+.link-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  height: 1px;
+  width: 100%;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 220ms var(--motion-ease);
+}
+.link-underline:hover::after,
+.link-underline:focus-visible::after {
+  transform: scaleX(1);
+}
+
+.cta-arrow {
+  display: inline-block;
+  transition: transform 200ms var(--motion-ease);
+}
+.group:hover .cta-arrow,
+a:hover .cta-arrow,
+button:hover .cta-arrow {
+  transform: translate(2px, -1px);
+}
+.cta-arrow-x {
+  display: inline-block;
+  transition: transform 200ms var(--motion-ease);
+}
+.group:hover .cta-arrow-x,
+a:hover .cta-arrow-x,
+button:hover .cta-arrow-x {
+  transform: translateX(3px);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+}
+
+/* Keyframes */
+@keyframes content-in {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cmd-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes lime-dot-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(182, 242, 58, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 0 4px rgba(182, 242, 58, 0);
+  }
+}
+
+@keyframes stipple-breathe {
+  0%,
+  100% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+@keyframes matrix-cell-in {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-content-in {
+  animation: content-in 260ms var(--motion-ease) both;
+}
+
+.animate-cmd-in {
+  animation: cmd-in 170ms var(--motion-ease) both;
+}
+
+.animate-lime-pulse {
+  animation: lime-dot-pulse 2.8s ease-in-out infinite;
+}
+
+.animate-matrix-cell {
+  animation: matrix-cell-in 360ms var(--motion-ease) both;
+}
+
+/* Scroll-triggered reveal primitive */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 420ms var(--motion-ease), transform 420ms var(--motion-ease);
+}
+[data-reveal="visible"] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Full horizontal bar fill transition */
+.bar-fill {
+  transition: width 680ms var(--motion-ease);
+}
+
+/* Strict accessibility: honour prefers-reduced-motion everywhere */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .panel-grid-animated,
+  .animate-lime-pulse {
+    animation: none !important;
+  }
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .spotlight-panel::before {
+    display: none !important;
+  }
+}

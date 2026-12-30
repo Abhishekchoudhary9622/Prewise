@@ -1,0 +1,7 @@
+name: variant_a_groq_v1
+prompt_version: qualification_v1
+rubric_version: rubric_v1
+provider: groq
+model: llama-3.3-70b-versatile
+offline_model_alias: fake-deterministic-v1
+description: Terse v1 baseline qualification prompt (minimal disqualifier and nuance guidance)

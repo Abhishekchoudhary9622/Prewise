@@ -1,0 +1,7 @@
+name: variant_b_groq_v2
+prompt_version: qualification_v2
+rubric_version: rubric_v1
+provider: groq
+model: llama-3.3-70b-versatile
+offline_model_alias: fake-deterministic-v2
+description: Hardened v2 qualification prompt with explicit security boundary, bands, disqualifiers, and verbatim grounding rules

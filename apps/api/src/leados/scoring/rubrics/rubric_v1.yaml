@@ -1,0 +1,79 @@
+version: rubric_v1
+
+tiers:
+  hot_min: 70
+  warm_min: 40
+
+confidence:
+  hot_auto_route_min: 0.70
+  warm_auto_followup_min: 0.55
+  cold_no_clarify_min: 0.50
+  max_clarification_turns: 2
+  weights:
+    completeness: 0.40
+    grounding: 0.25
+    llm_calibrated: 0.20
+    consistency: 0.15
+  completeness_fields:
+    need: 0.30
+    budget: 0.25
+    timeline: 0.20
+    authority: 0.15
+    company: 0.10
+  penalties:
+    per_contradiction: 0.15
+    medium_injection: 0.15
+    high_injection: 0.30
+    repair_retry_used: 0.10
+    llm_confidence_cap: 0.90
+
+dimensions:
+  need_clarity:
+    max: 25
+    values:
+      clear_specific: 25
+      general_goal: 14
+      exploratory: 6
+      unclear: 0
+  budget_fit:
+    max: 25
+    values:
+      enterprise: 25
+      mid_market: 16
+      constrained: 8
+      no_budget: 0
+      unknown: 0
+  timeline_urgency:
+    max: 20
+    values:
+      immediate: 20
+      short_term: 14
+      medium_term: 7
+      long_term: 2
+      unknown: 0
+  authority:
+    max: 15
+    values:
+      decision_maker: 15
+      influencer: 9
+      researcher: 4
+      unknown: 0
+  company_fit:
+    max: 10
+    values:
+      strong_b2b: 10
+      small_plausible: 6
+      unverified: 0
+  engagement_intent:
+    max: 5
+    values:
+      explicit_booking: 5
+      active_engagement: 3
+      passive: 1
+
+disqualifier_caps:
+  spam_or_bot: 15
+  job_seeker: 15
+  student_project: 15
+  vendor_pitch: 15
+  explicit_no_budget: 35

@@ -1,0 +1,275 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 780" width="1280" height="780" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#171917" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <pattern id="darkGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#F1F0EC" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 8.5 5 L 0 9 z" fill="#52554F"/>
+    </marker>
+    <marker id="arrowLime" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 8.5 5 L 0 9 z" fill="#B6F23A"/>
+    </marker>
+    <marker id="arrowDark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 8.5 5 L 0 9 z" fill="#171917"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 8.5 5 L 0 9 z" fill="#B45309"/>
+    </marker>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 24px; font-weight: 700; fill: #171917; letter-spacing: -0.02em; }
+      .subtitle { font-size: 12px; fill: #52554F; }
+      .eyebrow { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; font-weight: 600; letter-spacing: 0.14em; fill: #52554F; }
+      .eyebrow-light { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; font-weight: 600; letter-spacing: 0.14em; fill: #9A9E97; }
+      .card-title { font-size: 12.5px; font-weight: 600; fill: #171917; }
+      .card-sub { font-size: 10.5px; fill: #52554F; }
+      .card-title-light { font-size: 12.5px; font-weight: 600; fill: #F1F0EC; }
+      .card-sub-light { font-size: 10.5px; fill: #A4A8A0; }
+      .tag { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9px; font-weight: 600; letter-spacing: 0.08em; }
+      .edge-label { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9px; fill: #52554F; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1280" height="780" fill="#F1F0EC"/>
+  <rect width="1280" height="780" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <rect x="32" y="24" width="1216" height="68" fill="#FFFFFF" stroke="#DDDAD2" stroke-width="1" rx="3"/>
+  <rect x="32" y="24" width="6" height="68" fill="#B6F23A" rx="1"/>
+  <text x="54" y="45" class="eyebrow">[ PREWISE / LEADOS — SYSTEM ARCHITECTURE ]</text>
+  <text x="54" y="72" class="title">Deterministic Control Plane + Sandboxed LLM Orchestration</text>
+
+  <!-- Header badges -->
+  <rect x="890" y="42" width="108" height="30" fill="#171917" rx="3"/>
+  <circle cx="905" cy="57" r="3.5" fill="#B6F23A"/>
+  <text x="915" y="61" class="tag" fill="#F1F0EC">GROQ LIVE OK</text>
+  <rect x="1006" y="42" width="112" height="30" fill="#F1F0EC" stroke="#C6C2B8" rx="3"/>
+  <text x="1018" y="61" class="tag" fill="#171917">46/46 PYTEST</text>
+  <rect x="1126" y="42" width="104" height="30" fill="#F1F0EC" stroke="#C6C2B8" rx="3"/>
+  <text x="1138" y="61" class="tag" fill="#171917">NEXT 15.5.31</text>
+
+  <!-- ROW 1: INBOUND & INGESTION -->
+  <text x="36" y="118" class="eyebrow">01 / INBOUND CHANNELS</text>
+  <text x="330" y="118" class="eyebrow">02 / API, IDEMPOTENCY &amp; IDENTITY RESOLUTION</text>
+
+  <!-- Inbound cards -->
+  <rect x="32" y="128" width="232" height="58" fill="#FFFFFF" stroke="#C6C2B8" stroke-width="1" rx="3"/>
+  <rect x="44" y="141" width="32" height="14" fill="#171917" rx="2"/>
+  <text x="50" y="151" class="tag" fill="#B6F23A">IG</text>
+  <text x="84" y="152" class="card-title">Instagram Webhook</text>
+  <text x="44" y="172" class="card-sub mono">POST /api/v1/webhooks/instagram</text>
+
+  <rect x="32" y="196" width="232" height="58" fill="#FFFFFF" stroke="#C6C2B8" stroke-width="1" rx="3"/>
+  <rect x="44" y="209" width="36" height="14" fill="#171917" rx="2"/>
+  <text x="50" y="219" class="tag" fill="#F1F0EC">WEB</text>
+  <text x="88" y="220" class="card-title">Website Lead Form</text>
+  <text x="44" y="240" class="card-sub mono">POST /api/v1/forms/submit</text>
+
+  <!-- Ingestion container -->
+  <rect x="326" y="128" width="626" height="126" fill="#FFFFFF" stroke="#C6C2B8" stroke-width="1" rx="3"/>
+
+  <!-- Step boxes inside Ingestion -->
+  <rect x="342" y="146" width="180" height="90" fill="#F8F7F4" stroke="#DDDAD2" rx="3"/>
+  <text x="354" y="166" class="tag" fill="#787B74">INGESTION GATE</text>
+  <text x="354" y="185" class="card-title">Auth &amp; Validation</text>
+  <text x="354" y="203" class="card-sub">• HMAC-SHA256 signature</text>
+  <text x="354" y="219" class="card-sub">• Pydantic + Honeypot + CORS</text>
+
+  <rect x="548" y="146" width="180" height="90" fill="#F8F7F4" stroke="#DDDAD2" rx="3"/>
+  <text x="560" y="166" class="tag" fill="#787B74">DEDUPLICATION</text>
+  <text x="560" y="185" class="card-title">Idempotency Gate</text>
+  <text x="560" y="203" class="card-sub">• UNIQUE idempotency_key</text>
+  <text x="560" y="219" class="card-sub">• Replay → HTTP 200 (0 LLM)</text>
+
+  <rect x="754" y="146" width="182" height="90" fill="#F8F7F4" stroke="#DDDAD2" rx="3"/>
+  <text x="766" y="166" class="tag" fill="#787B74">NORMALISATION</text>
+  <text x="766" y="185" class="card-title">Identity Resolver</text>
+  <text x="766" y="203" class="card-sub">• Canonical email / phone / IG</text>
+  <text x="766" y="219" class="card-sub">• Merges cross-channel leads</text>
+
+  <!-- Next.js UI box on right -->
+  <text x="984" y="118" class="eyebrow">OPERATOR WORKSPACE</text>
+  <rect x="980" y="128" width="268" height="126" fill="#FFFFFF" stroke="#171917" stroke-width="1.25" rx="3"/>
+  <rect x="980" y="128" width="268" height="24" fill="#171917" rx="2"/>
+  <text x="992" y="144" class="tag" fill="#B6F23A">NEXT.JS 15.5.31 + TAILWIND + RECHARTS</text>
+  <text x="994" y="172" class="card-title">Prewise LeadOS Web UI (8 Routes)</text>
+  <text x="994" y="191" class="card-sub mono">/  ·  /leads  ·  /leads/[id]  ·  /reviews</text>
+  <text x="994" y="208" class="card-sub mono">/meetings  ·  /evaluations  ·  /audit  ·  /intake</text>
+  <text x="994" y="232" class="card-sub">⌘K palette · Light/Dark · RBAC / JWT auth</text>
+
+  <!-- Arrows Row 1 -->
+  <line x1="264" y1="157" x2="324" y2="176" stroke="#52554F" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="264" y1="225" x2="324" y2="208" stroke="#52554F" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="522" y1="191" x2="546" y2="191" stroke="#52554F" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="728" y1="191" x2="752" y2="191" stroke="#52554F" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <!-- UI <-> API Intake arrow -->
+  <line x1="980" y1="191" x2="954" y2="191" stroke="#171917" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#arrowDark)"/>
+
+  <!-- ROW 2: DARK CONTROL PANEL — LANGGRAPH ORCHESTRATION -->
+  <rect x="32" y="284" width="1216" height="248" fill="#171917" stroke="#2B2F2B" stroke-width="1.5" rx="4"/>
+  <rect x="32" y="284" width="1216" height="248" fill="url(#darkGrid)" rx="4"/>
+
+  <text x="54" y="310" class="eyebrow-light">03 / LANGGRAPH STATEGRAPH ORCHESTRATION  ·  DETERMINISTIC GATES WRAP SANDBOXED LLM</text>
+  <rect x="1032" y="297" width="194" height="20" fill="#202320" stroke="#3A3F3A" rx="2"/>
+  <circle cx="1044" cy="307" r="3" fill="#B6F23A"/>
+  <text x="1054" y="311" class="tag" fill="#F1F0EC">ZERO LLM STATE MUTATION</text>
+
+  <!-- Connector from Identity Resolver into LangGraph Gate 1 -->
+  <path d="M 845 254 L 845 270 L 130 270 L 130 330" fill="none" stroke="#171917" stroke-width="1.5" marker-end="url(#arrowDark)"/>
+  <text x="415" y="266" class="edge-label">Canonical lead_id + normalised message + correlation_id</text>
+
+  <!-- Gate 1 -->
+  <rect x="52" y="332" width="156" height="84" fill="#202320" stroke="#B6F23A" stroke-width="1.25" rx="3"/>
+  <text x="64" y="352" class="tag" fill="#B6F23A">GATE 1 · SAFETY</text>
+  <text x="64" y="370" class="card-title-light">Opt-Out Check</text>
+  <text x="64" y="388" class="card-sub-light">Deterministic regex</text>
+  <text x="64" y="403" class="card-sub-light">Cancels queued jobs</text>
+
+  <!-- Gate 1.5 -->
+  <rect x="228" y="332" width="156" height="84" fill="#202320" stroke="#3A3F3A" stroke-width="1" rx="3"/>
+  <text x="240" y="352" class="tag" fill="#FBBF24">GATE 1.5 · HITL</text>
+  <text x="240" y="370" class="card-title-light">Complaint / Human</text>
+  <text x="240" y="388" class="card-sub-light">Immediate escalation</text>
+  <text x="240" y="403" class="card-sub-light">0 LLM · 0 auto-send</text>
+
+  <!-- Gate 2 -->
+  <rect x="404" y="332" width="156" height="84" fill="#202320" stroke="#3A3F3A" stroke-width="1" rx="3"/>
+  <text x="416" y="352" class="tag" fill="#FBBF24">GATE 2 · DEFENSE</text>
+  <text x="416" y="370" class="card-title-light">Injection Scanner</text>
+  <text x="416" y="388" class="card-sub-light">5-layer XML sandbox</text>
+  <text x="416" y="403" class="card-sub-light">risk ≥ 0.85 → review</text>
+
+  <!-- Sandboxed LLM Box -->
+  <rect x="580" y="324" width="212" height="100" fill="#262A24" stroke="#B6F23A" stroke-width="1.5" stroke-dasharray="5 3" rx="3"/>
+  <text x="594" y="344" class="tag" fill="#B6F23A">SANDBOXED LLM PLANE</text>
+  <text x="594" y="363" class="card-title-light">Structured Qualification</text>
+  <text x="594" y="381" class="card-sub-light">Groq (openai/gpt-oss-120b)</text>
+  <text x="594" y="396" class="card-sub-light">OpenAI-compat / Fake adapter</text>
+  <text x="594" y="411" class="card-sub-light">JSON repair loop (max 2)</text>
+
+  <!-- Grounding -->
+  <rect x="812" y="332" width="136" height="84" fill="#202320" stroke="#3A3F3A" stroke-width="1" rx="3"/>
+  <text x="824" y="352" class="tag" fill="#9A9E97">VERIFY</text>
+  <text x="824" y="370" class="card-title-light">Evidence Check</text>
+  <text x="824" y="388" class="card-sub-light">Verbatim / token</text>
+  <text x="824" y="403" class="card-sub-light">overlap ≥ 0.75</text>
+
+  <!-- Scoring -->
+  <rect x="968" y="332" width="132" height="84" fill="#202320" stroke="#B6F23A" stroke-width="1.25" rx="3"/>
+  <text x="980" y="352" class="tag" fill="#B6F23A">DETERMINISTIC</text>
+  <text x="980" y="370" class="card-title-light">Score Engine</text>
+  <text x="980" y="388" class="card-sub-light">rubric_v1 / v2 (0-100)</text>
+  <text x="980" y="403" class="card-sub-light">Confidence (0.0-1.0)</text>
+
+  <!-- Routing -->
+  <rect x="1120" y="332" width="110" height="84" fill="#202320" stroke="#3A3F3A" stroke-width="1" rx="3"/>
+  <text x="1132" y="352" class="tag" fill="#B6F23A">POLICY</text>
+  <text x="1132" y="370" class="card-title-light">Router</text>
+  <text x="1132" y="388" class="card-sub-light">Pure Python</text>
+  <text x="1132" y="403" class="card-sub-light">State guard</text>
+
+  <!-- Horizontal arrows inside Dark Panel -->
+  <line x1="208" y1="374" x2="226" y2="374" stroke="#B6F23A" stroke-width="1.5" marker-end="url(#arrowLime)"/>
+  <line x1="384" y1="374" x2="402" y2="374" stroke="#B6F23A" stroke-width="1.5" marker-end="url(#arrowLime)"/>
+  <line x1="560" y1="374" x2="578" y2="374" stroke="#B6F23A" stroke-width="1.5" marker-end="url(#arrowLime)"/>
+  <line x1="792" y1="374" x2="810" y2="374" stroke="#B6F23A" stroke-width="1.5" marker-end="url(#arrowLime)"/>
+  <line x1="948" y1="374" x2="966" y2="374" stroke="#B6F23A" stroke-width="1.5" marker-end="url(#arrowLime)"/>
+  <line x1="1100" y1="374" x2="1118" y2="374" stroke="#B6F23A" stroke-width="1.5" marker-end="url(#arrowLime)"/>
+
+  <!-- Bottom lane inside Dark Panel: Action Draft & Outbound Policy -->
+  <rect x="720" y="446" width="290" height="62" fill="#202320" stroke="#3A3F3A" rx="3"/>
+  <text x="734" y="467" class="tag" fill="#9A9E97">ACTION DRAFTING (PROMPT-VERSIONED)</text>
+  <text x="734" y="486" class="card-title-light">Clarify (≤2 turns) · Warm Follow-up · Hot Meeting</text>
+  <text x="734" y="500" class="card-sub-light">clarifier_v1.md  ·  followup_v1.md  ·  meeting_proposal</text>
+
+  <rect x="1032" y="446" width="198" height="62" fill="#202320" stroke="#B6F23A" stroke-width="1.25" rx="3"/>
+  <text x="1044" y="467" class="tag" fill="#B6F23A">OUTBOUND POLICY</text>
+  <text x="1044" y="486" class="card-title-light">Copy Validator</text>
+  <text x="1044" y="500" class="card-sub-light">Blocks leaks, URLs, discounts</text>
+
+  <!-- Routing -> Draft -> Outbound Policy -->
+  <path d="M 1175 416 L 1175 432 L 865 432 L 865 444" fill="none" stroke="#B6F23A" stroke-width="1.25" marker-end="url(#arrowLime)"/>
+  <line x1="1010" y1="477" x2="1030" y2="477" stroke="#B6F23A" stroke-width="1.5" marker-end="url(#arrowLime)"/>
+
+  <!-- Short-circuit outcome pills inside dark panel -->
+  <rect x="52" y="446" width="156" height="62" fill="#2A1F1F" stroke="#7F1D1D" rx="3"/>
+  <text x="64" y="467" class="tag" fill="#FCA5A5">OPT-OUT TERMINAL</text>
+  <text x="64" y="486" class="card-title-light">opt_out_blocked</text>
+  <text x="64" y="500" class="card-sub-light">No further sends ever</text>
+  <line x1="130" y1="416" x2="130" y2="444" stroke="#F87171" stroke-width="1.25" marker-end="url(#arrowAmber)"/>
+
+  <rect x="228" y="446" width="332" height="62" fill="#2B2418" stroke="#92400E" rx="3"/>
+  <text x="242" y="467" class="tag" fill="#FCD34D">FAIL-SAFE ESCALATION (0 AUTO-SEND)</text>
+  <text x="242" y="486" class="card-title-light">Human Review Queue (HITL)</text>
+  <text x="242" y="500" class="card-sub-light">complaint · human_requested · injection_alert · retry_exhausted</text>
+  <line x1="306" y1="416" x2="306" y2="444" stroke="#FBBF24" stroke-width="1.25" marker-end="url(#arrowAmber)"/>
+  <line x1="482" y1="416" x2="482" y2="444" stroke="#FBBF24" stroke-width="1.25" marker-end="url(#arrowAmber)"/>
+  <path d="M 686 424 L 686 477 L 562 477" fill="none" stroke="#FBBF24" stroke-width="1.25" stroke-dasharray="3 3" marker-end="url(#arrowAmber)"/>
+  <text x="580" y="471" class="tag" fill="#FCD34D">exhausted</text>
+
+  <!-- ROW 3: PERSISTENCE, OUTBOX EXECUTION & EVALUATION -->
+  <text x="36" y="562" class="eyebrow">04 / PERSISTENCE (SUPABASE POSTGRESQL / INMEMORY)</text>
+  <text x="646" y="562" class="eyebrow">05 / ASYNC OUTBOX &amp; ADAPTERS</text>
+  <text x="984" y="562" class="eyebrow">06 / EVALUATION HARNESS</text>
+
+  <!-- Persistence Container -->
+  <rect x="32" y="572" width="584" height="148" fill="#FFFFFF" stroke="#C6C2B8" rx="3"/>
+  <rect x="48" y="588" width="174" height="54" fill="#F8F7F4" stroke="#DDDAD2" rx="3"/>
+  <text x="60" y="609" class="card-title">CRM &amp; Scoring</text>
+  <text x="60" y="627" class="card-sub mono">leads · scores · routing</text>
+
+  <rect x="236" y="588" width="174" height="54" fill="#F8F7F4" stroke="#DDDAD2" rx="3"/>
+  <text x="248" y="609" class="card-title">HITL &amp; Checkpoints</text>
+  <text x="248" y="627" class="card-sub mono">review_tasks · checkpoints</text>
+
+  <rect x="424" y="588" width="176" height="54" fill="#F8F7F4" stroke="#DDDAD2" rx="3"/>
+  <text x="436" y="609" class="card-title">Transactional Outbox</text>
+  <text x="436" y="627" class="card-sub mono">follow_up_jobs · meetings</text>
+
+  <rect x="48" y="654" width="362" height="50" fill="#171917" rx="3"/>
+  <text x="62" y="675" class="tag" fill="#B6F23A">APPEND-ONLY DB TRIGGERS · RLS POLICIES</text>
+  <text x="62" y="692" class="card-sub-light mono">audit_logs · opt_out_events (UPDATE/DELETE blocked)</text>
+
+  <rect x="424" y="654" width="176" height="50" fill="#F8F7F4" stroke="#DDDAD2" rx="3"/>
+  <text x="436" y="675" class="card-title">Migrations 0001–0004</text>
+  <text x="436" y="692" class="card-sub mono">14 tables · UNIQUE/CHECK</text>
+
+  <!-- Execution Container -->
+  <rect x="642" y="572" width="310" height="148" fill="#FFFFFF" stroke="#C6C2B8" rx="3"/>
+  <rect x="658" y="588" width="278" height="54" fill="#F8F7F4" stroke="#171917" stroke-width="1" rx="3"/>
+  <text x="670" y="608" class="tag" fill="#171917">OUTBOX WORKER · SKIP LOCKED</text>
+  <text x="670" y="627" class="card-sub">Gate 3 opt-out · Exp. backoff + jitter · DLQ</text>
+
+  <rect x="658" y="654" width="132" height="50" fill="#F8F7F4" stroke="#DDDAD2" rx="3"/>
+  <text x="670" y="675" class="card-title">Messaging</text>
+  <text x="670" y="692" class="card-sub mono">Mock / Resend</text>
+
+  <rect x="804" y="654" width="132" height="50" fill="#F8F7F4" stroke="#DDDAD2" rx="3"/>
+  <text x="816" y="675" class="card-title">Calendar (Hot)</text>
+  <text x="816" y="692" class="card-sub mono">Mock / Cal.com</text>
+
+  <!-- Evaluation Container -->
+  <rect x="978" y="572" width="270" height="148" fill="#FFFFFF" stroke="#C6C2B8" rx="3"/>
+  <rect x="994" y="588" width="238" height="54" fill="#171917" rx="3"/>
+  <text x="1008" y="608" class="tag" fill="#B6F23A">BENCHMARK CLI (--require-live)</text>
+  <text x="1008" y="627" class="card-sub-light">46 cases + 3 dedup scenarios</text>
+  <text x="996" y="666" class="card-title">Live Groq · rubric_v2</text>
+  <text x="996" y="684" class="card-sub mono">Acc 95.0% · Macro F1 0.9491</text>
+  <text x="996" y="700" class="card-sub mono">Hot R 100% · Safety 6/6 · $0.045</text>
+
+  <!-- Vertical connectors Row 2 -> Row 3 -->
+  <line x1="130" y1="508" x2="130" y2="570" stroke="#52554F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <line x1="323" y1="508" x2="323" y2="570" stroke="#52554F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <path d="M 1131 508 L 1131 545 L 512 545 L 512 570" fill="none" stroke="#52554F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <line x1="600" y1="615" x2="656" y2="615" stroke="#171917" stroke-width="1.5" marker-end="url(#arrowDark)"/>
+  <line x1="724" y1="642" x2="724" y2="652" stroke="#52554F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <line x1="870" y1="642" x2="870" y2="652" stroke="#52554F" stroke-width="1.25" marker-end="url(#arrow)"/>
+
+  <!-- Footer -->
+  <text x="32" y="752" class="eyebrow">PREWISE LEADOS  ·  FASTAPI + LANGGRAPH + GROQ + NEXT.JS 15 + SUPABASE POSTGRESQL</text>
+  <text x="1248" y="752" text-anchor="end" class="eyebrow">SOURCE: APPS/API/SRC/LEADOS  ·  2026-12-30</text>
+</svg>
